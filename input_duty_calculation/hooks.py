@@ -8,6 +8,49 @@ app_license = "mit"
 # Apps
 # ------------------
 
+# fixtures = [
+#     {
+#         "dt": "Custom Field",
+#         "filters": [
+#             ["name", "=", "Purchase Order Item-custom_input_duty_calculation"]
+#         ]
+#     }
+# ]
+
+
+fixtures = [
+    {
+        "dt": "Custom Field",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "Purchase Order Item-custom_input_duty_calculation",
+                    "Purchase Receipt Item-custom_input_duty_calculation",
+                    "Purchase Invoice Item-custom_input_duty_calculation",
+                    "Sales Order Item-custom_input_duty_calculation",
+                    "Sales Invoice Item-custom_input_duty_calculation",
+                    "Delivery Note Item-custom_input_duty_calculation"
+                ]
+            ]
+        ]
+    }
+]
+
+# doctype_js = {
+#     "Purchase Order": "public/js/purchase_order.js"
+# }
+
+doctype_js = {
+    "Purchase Order": "public/js/purchase_order.js",
+    "Purchase Receipt": "public/js/purchase_receipt.js",
+    "Purchase Invoice": "public/js/purchase_invoice.js",
+    "Sales Order": "public/js/sales_order.js",
+    "Sales Invoice": "public/js/sales_invoice.js",
+    "Delivery Note": "public/js/delivery_note.js",
+}
+
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page

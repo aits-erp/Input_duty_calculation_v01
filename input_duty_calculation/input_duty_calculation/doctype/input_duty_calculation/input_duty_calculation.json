@@ -1,0 +1,219 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-12-03 12:30:48.913188",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "reference_doctype",
+  "reference_name",
+  "reference_item_row",
+  "item_code",
+  "section_break_zpmm",
+  "additional_items",
+  "section_break_dbgz",
+  "duty_items",
+  "invoice_details_section",
+  "currency",
+  "exchange_rate",
+  "invoice_value",
+  "misc_charges",
+  "loading_charges",
+  "total_invoice_value",
+  "duty_calculation_section",
+  "freight",
+  "insurance_percentage",
+  "insurance_amount",
+  "assessable_value",
+  "custom_duty_percentage",
+  "custom_duty_amount",
+  "sws_percentage",
+  "sws_amount",
+  "igst_percentage",
+  "igst_amount",
+  "total_duty"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fieldname": "invoice_details_section",
+   "fieldtype": "Section Break",
+   "label": "Invoice Details"
+  },
+  {
+   "default": "INR",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "default": "1",
+   "fieldname": "exchange_rate",
+   "fieldtype": "Float",
+   "label": "Exchange Rate"
+  },
+  {
+   "fieldname": "invoice_value",
+   "fieldtype": "Currency",
+   "label": "Invoice Value"
+  },
+  {
+   "fieldname": "misc_charges",
+   "fieldtype": "Currency",
+   "label": "Misc Charges"
+  },
+  {
+   "fieldname": "loading_charges",
+   "fieldtype": "Currency",
+   "label": "Loading Charges"
+  },
+  {
+   "fieldname": "total_invoice_value",
+   "fieldtype": "Currency",
+   "label": "Total Invoice Value"
+  },
+  {
+   "fieldname": "duty_calculation_section",
+   "fieldtype": "Section Break",
+   "label": "Duty Calculation"
+  },
+  {
+   "fieldname": "freight",
+   "fieldtype": "Currency",
+   "label": "Freight"
+  },
+  {
+   "default": "0.03",
+   "fieldname": "insurance_percentage",
+   "fieldtype": "Float",
+   "label": "Insurance Percentage"
+  },
+  {
+   "fieldname": "insurance_amount",
+   "fieldtype": "Currency",
+   "label": "Insurance Amount"
+  },
+  {
+   "fieldname": "assessable_value",
+   "fieldtype": "Currency",
+   "label": "Assessable Value"
+  },
+  {
+   "default": "7.5",
+   "fieldname": "custom_duty_percentage",
+   "fieldtype": "Float",
+   "label": "Custom Duty Percentage"
+  },
+  {
+   "fieldname": "custom_duty_amount",
+   "fieldtype": "Currency",
+   "label": "Custom Duty Amount"
+  },
+  {
+   "default": "10",
+   "fieldname": "sws_percentage",
+   "fieldtype": "Float",
+   "label": "SWS Percentage"
+  },
+  {
+   "fieldname": "sws_amount",
+   "fieldtype": "Currency",
+   "label": "SWS Amount"
+  },
+  {
+   "default": "18",
+   "fieldname": "igst_percentage",
+   "fieldtype": "Float",
+   "label": "IGST Percentage"
+  },
+  {
+   "fieldname": "igst_amount",
+   "fieldtype": "Currency",
+   "label": "IGST Amount"
+  },
+  {
+   "fieldname": "total_duty",
+   "fieldtype": "Currency",
+   "label": "Total Duty"
+  },
+  {
+   "fieldname": "section_break_zpmm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "additional_items",
+   "fieldtype": "Table",
+   "label": "Additional Items",
+   "options": "Input Duty Additional Item"
+  },
+  {
+   "fieldname": "section_break_dbgz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "duty_items",
+   "fieldtype": "Table",
+   "label": "Duty Items",
+   "options": "Input Duty Item"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference DocType",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Data",
+   "label": "Reference Name"
+  },
+  {
+   "fieldname": "reference_item_row",
+   "fieldtype": "Data",
+   "label": "Reference Item Row"
+  },
+  {
+   "default": "IDC-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "IDC-.YYYY.-.#####"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-03 22:00:20.493893",
+ "modified_by": "Administrator",
+ "module": "Input Duty Calculation",
+ "name": "Input Duty Calculation",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
