@@ -178,6 +178,7 @@
   {
    "fieldname": "reference_item_row",
    "fieldtype": "Data",
+   "hidden": 1,
    "label": "Reference Item Row"
   },
   {
@@ -191,7 +192,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-03 22:00:20.493893",
+ "modified": "2026-12-04 10:25:22.131291",
  "modified_by": "Administrator",
  "module": "Input Duty Calculation",
  "name": "Input Duty Calculation",

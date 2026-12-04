@@ -1423,3 +1423,5 @@ function register_input_duty_reference_sync(parent_doctype) {
     });
 
 }
+
+register_input_duty_reference_sync("Sales Invoice");
