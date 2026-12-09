@@ -13,6 +13,8 @@
   "item_code",
   "section_break_zpmm",
   "additional_items",
+  "section_break_ryfq",
+  "other_charges",
   "section_break_dbgz",
   "duty_items",
   "invoice_details_section",
@@ -187,12 +189,22 @@
    "fieldtype": "Select",
    "label": "Naming Series",
    "options": "IDC-.YYYY.-.#####"
+  },
+  {
+   "fieldname": "section_break_ryfq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Table",
+   "label": "Other Charges",
+   "options": "Other Charges"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-04 10:25:22.131291",
+ "modified": "2026-12-09 11:15:54.049239",
  "modified_by": "Administrator",
  "module": "Input Duty Calculation",
  "name": "Input Duty Calculation",
